@@ -1,0 +1,24 @@
+Ejercicio 3:
+INICIO
+    sumaImpares ← 0
+    sumaPares ← 0
+    contadorPares ← 0
+    REPETIR
+        numero ← PEDIR número usando prompt y convertir a entero
+        SI numero ≠ 0 ENTONCES
+            SI numero MOD 2 = 0 ENTONCES
+                sumaPares ← sumaPares + numero
+                contadorPares ← contadorPares + 1
+            SINO
+                sumaImpares ← sumaImpares + numero
+            FIN SI
+        FIN SI
+    HASTA QUE numero = 0
+    SI contadorPares > 0 ENTONCES
+        promedioPares ← sumaPares / contadorPares
+    SINO
+        promedioPares ← 0
+    FIN SI
+    MOSTRAR "Suma de los impares: " + sumaImpares
+    MOSTRAR "Promedio de los pares: " + promedioPares
+FIN
